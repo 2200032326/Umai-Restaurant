@@ -1,0 +1,17 @@
+{
+  "name": "umai-japanese-restaurant",
+  "version": "1.0.0",
+  "description": "A modern website for Umai Japanese Restaurant",
+  "main": "index.html",
+  "scripts": {
+  "start": "npx http-server -p 3002",
+  "dev": "npx live-server --port=3002"
+  },
+  "keywords": ["restaurant", "japanese", "food", "website"],
+  "author": "Umai Restaurant",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
